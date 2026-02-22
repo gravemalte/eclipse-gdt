@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+
+<!-- ================================================================== -->
+    <!-- Go Project Nature                                                    -->
+    <!-- ================================================================== -->
+    <extension
+            id="nature"
+            name="GDT Nature"
+            point="org.eclipse.core.resources.natures">
+        <runtime>
+            <run class="org.eclipse.gdt.core.nature.GDTNature"/>
+        </runtime>
+        <!-- Declare that the Go builder is part of this nature -->
+        <builder id="org.eclipse.gdt.core.gdtBuilder"/>
+    </extension>
+
+    <!-- ================================================================== -->
+    <!-- Go Project Builder                                                   -->
+    <!-- ================================================================== -->
+    <extension
+            id="gdtBuilder"
+            name="GDT Builder"
+            point="org.eclipse.core.resources.builders">
+        <builder
+                hasNature="true"
+                isConfigurable="false"
+                supportsConfigurations="false">
+            <run class="org.eclipse.gdt.core.builder.GDTBuilder"/>
+        </builder>
+    </extension>
+
+    <!-- ================================================================== -->
+    <!-- Go Problem Marker                                                    -->
+    <!-- Diagnostics from gopls (via LSP4E) will be mapped to this type.    -->
+    <!-- ================================================================== -->
+    <extension
+            id="gdtProblem"
+            name="GDT Problem"
+            point="org.eclipse.core.resources.markers">
+        <super type="org.eclipse.core.resources.problemmarker"/>
+        <persistent value="true"/>
+    </extension>
+    
+    <extension point="org.eclipse.core.contenttype.contentTypes">
+        <content-type
+                id="org.eclipse.gdt.core.gdtGoSource"
+                name="Go Source File"
+                base-type="org.eclipse.core.runtime.text"
+                priority="normal"
+                file-extensions="go"/>
+    </extension>
+
+</plugin>

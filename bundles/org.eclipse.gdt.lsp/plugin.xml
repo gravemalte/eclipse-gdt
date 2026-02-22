@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+   <extension
+         point="org.eclipse.lsp4e.languageServer">
+      <server
+            class="org.eclipse.gdt.lsp.gopls.GoplsStreamConnectionProvider"
+            clientImpl="org.eclipse.gdt.lsp.gopls.GoplsLanguageClient"
+            id="org.eclipse.gdt.lsp.gopls"
+            label="Go Language Server (gopls)"
+            singleton="true">
+      </server>
+      <contentTypeMapping
+            contentType="org.eclipse.gdt.core.gdtGoSource"
+            id="org.eclipse.gdt.lsp.gopls"
+            languageId="org.eclipse.gdt.lsp.gopls">
+      </contentTypeMapping>
+   </extension>
+
+</plugin>

@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+Bundle-ManifestVersion: 2
+Bundle-Name: Lsp
+Bundle-SymbolicName: org.eclipse.gdt.lsp;singleton:=true
+Bundle-Version: 1.0.0.qualifier
+Require-Bundle: org.eclipse.lsp4e,
+ org.eclipse.core.runtime,
+ org.eclipse.lsp4j,
+ org.eclipse.ui.ide,
+ org.eclipse.lsp4j.jsonrpc
+Automatic-Module-Name: org.eclipse.gdt.lsp
+Bundle-RequiredExecutionEnvironment: JavaSE-21
+Export-Package: org.eclipse.gdt.lsp
+Import-Package: org.eclipse.lsp4j.jsonrpc.messages;version="[1.0.0,2.0.0)"

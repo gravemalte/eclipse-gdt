@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<site>
+   <description name="Eclipse GDT">
+      The Eclipse Go Development Tools (GDT)
+   </description>
+   <feature url="features/org.eclipse.gdt.feature_1.0.0.qualifier.jar" id="org.eclipse.gdt.feature" version="0.0.0">
+      <category name="org.eclipse.gdt"/>
+   </feature>
+   <category-def name="org.eclipse.gdt" label="Go Development Tools (GDT)"/>
+</site>
